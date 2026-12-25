@@ -10,6 +10,10 @@ A native Rust desktop workspace for working with AI coding agents. Open a projec
 - Project-local plugins and MCP servers over stdio
 - Parallel read-only subagents and project ZIP export
 
+## Windows desktop app
+
+Download [ZCoder-Gray.exe](dist/ZCoder-Gray.exe) from the repository and launch it. Local inference requires a separately installed Ollama runtime and model. Machine-specific Ollama paths are not included.
+
 ## Getting started
 
 Install Rust with [rustup](https://rustup.rs/) and the native linker tools for your platform. On Windows, the MSVC toolchain requires Visual Studio Build Tools with the C++ workload.
