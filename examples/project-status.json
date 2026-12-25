@@ -1,0 +1,1 @@
+{"name":"project-status","program":"git","args":["status","--short"]}
